@@ -84,3 +84,6 @@ Radical Sovereignty               One-Job-Principle (OJP)           Tri-Dimensio
 ## 📜 License
 
 Released under the **MIT License**. Engineered for independent developers, lone engineers, and small organizations seeking true technical sovereignty.
+
+---
+Part of the **[RMediaTech](https://rmediatech.com)** sovereign engineering ecosystem — flat-rate real-time voice & video infrastructure ([Pricing](https://rmediatech.com/#pricing)) and dedicated single-tenant servers ([Inquire](https://rmediatech.com/#dedicated-node-inquiry)).
